@@ -6,7 +6,8 @@
 ## Overview
 This project demonstrates an advanced Human-Robot Interaction (HRI) interface by integrating a Large Language Model (Gemini 3.1 pro preview via LangChain) directly into a ROS2 middleware environment. It acts as an "Agentic Bridge," allowing users to control a simulated robotic entity using purely natural language.
 
-**Watch the Demo:**
+Here is the demonstration of the robot working:
+
 https://github.com/user-attachments/assets/447629e8-cce9-4024-bc39-b5982eb946cd
 
 This was built to explore use cases for interacting and networked humanoids, bridging the gap between stochastic AI intent parsing and deterministic robotic control loops.
